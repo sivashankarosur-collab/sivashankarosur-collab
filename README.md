@@ -1,6 +1,6 @@
 
 
-```html
+html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:0891B2&height=220&section=header&text=OSURI%20SIVA%20SHANKAR&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20GENERATIVE%20AI%20STUDENT&descAlignY=60&descSize=16" width="100%" />
@@ -221,5 +221,5 @@ I am continuously exploring new ideas and building projects in AI, Machine Learn
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:0F172A&height=110&section=footer" width="100%"/>
 
 </div>
-```
+
 
